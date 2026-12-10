@@ -92,3 +92,17 @@
 .contact-page .map-placeholder {
   min-height: 150px;
 }
+/* ===== Phones and small tablets ===== */
+@media (max-width: 860px) {
+  .contact-page .two { grid-template-columns: 1fr; gap: 28px; }
+  .contact-page .info { order: 2; }
+}
+@media (max-width: 560px) {
+  .contact-page .wrap { padding: 0 16px; }
+  .contact-page .row3, .contact-page .row { grid-template-columns: 1fr; gap: 12px; }
+  .contact-page form#f input, .contact-page form#f select, .contact-page form#f textarea { font-size: 16px; min-height: 48px; }
+  .contact-page form#f textarea { min-height: 120px; }
+  .contact-page form#f .btn { width: 100%; justify-content: center; }
+  .contact-page .info p, .contact-page .info a { overflow-wrap: anywhere; }
+  .contact-page .map-box { height: 220px; }
+}
