@@ -656,3 +656,8 @@ footer .social-icons a,footer .social-icons button{background:#e3d8c3!important;
 footer .copyright-text,footer .copyright-text *{color:#6b6358!important;border-color:#dccfb8!important}
 footer .legal-links button,footer .legal-links span{color:#6b6358!important;background:transparent!important}
 footer .legal-links button:hover{color:#1f1d1a!important}
+/* centre the account icon in its circle, and the letters in the language switch */
+header .pill nav button.acc{padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:0!important;flex:0 0 auto}
+header .pill nav button.acc svg{display:block;margin:0!important;width:18px!important;height:18px!important}
+.pill nav .lang-toggle button{display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;padding:0 10px!important}
+.pill nav .lang-toggle button[lang="hi"]{padding-top:2px!important}
