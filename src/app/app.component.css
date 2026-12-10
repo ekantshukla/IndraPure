@@ -591,3 +591,25 @@ h1 .hb{color:#2A5EC4!important}
 .hero-bottle{filter:drop-shadow(0 18px 22px rgba(17,24,39,.14))!important}
 h2 .hb,.hb{color:#2A5EC4!important}
 .family{max-width:520px!important;width:100%}
+
+/* ===== Login / register note: keep the link inline with its sentence ===== */
+.soon-line{display:block!important;line-height:1.6}
+.soon-line .tag{display:inline-block;margin:0 8px 6px 0;vertical-align:middle}
+
+/* ===== Header colour: jar blue bar, white logo and icons (same shape) ===== */
+header .pill{background:#2A5EC4!important;border-color:transparent!important;box-shadow:0 8px 24px rgba(42,94,196,.22)!important}
+header .brand .logo-word{filter:brightness(0) invert(1)}
+.pill nav button,.pill nav button.hot{color:#fff!important}
+.pill nav button:hover,.pill nav button.hot:hover{background:rgba(255,255,255,.16)!important;color:#fff!important}
+.pill nav button.on,.pill nav button.hot.on{background:#fff!important;color:#2A5EC4!important;box-shadow:none!important}
+/* compact language switch */
+.lang-toggle{background:rgba(255,255,255,.16)!important;border:0!important;padding:2px!important;gap:0!important;height:30px;align-items:center;border-radius:999px!important}
+.pill nav .lang-toggle button{color:#fff!important;background:transparent!important;font-size:.74rem!important;font-weight:700!important;padding:0 9px!important;height:26px!important;min-height:26px!important;min-width:0!important;line-height:26px!important;border-radius:999px!important;box-shadow:none!important}
+.pill nav .lang-toggle button[lang="hi"]{font-size:.84rem!important}
+.pill nav .lang-toggle button[aria-pressed="true"]{background:#fff!important;color:#2A5EC4!important}
+.pill nav .lang-toggle button:hover:not([aria-pressed="true"]){background:rgba(255,255,255,.14)!important}
+/* account icon: same round circle on every page */
+header .pill nav button.acc{width:34px!important;height:34px!important;min-height:34px!important;border:0!important;border-radius:50%!important;background:rgba(255,255,255,.16)!important;color:#fff!important;box-shadow:none!important}
+header .acc svg{width:18px!important;height:18px!important}
+header .pill nav button.acc:hover{background:rgba(255,255,255,.26)!important}
+header .pill nav button.acc.on{background:#fff!important;color:#2A5EC4!important}
