@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.angular/
+out-tsc/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,3 @@
+/* Page-specific styles. Shared layout and typography live in app.component.css. */
+.careers-page .card { align-content: start; }
+.careers-page .btn { margin-top: 8px; }

@@ -1,0 +1,56 @@
+/* 20 L cold jar booking page */
+.cj-hero { background: linear-gradient(115deg, #ffffff 0, #dee1e5 100%); padding: 48px 0; }
+.cj-hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.cj-hero-grid h1 { margin-top: 12px; }
+.cj-hero-grid p { margin-bottom: 24px; }
+.cj-hero-img { width: 100%; max-width: 320px; height: auto; justify-self: center; }
+
+.cj-feats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.cj-feats div { background: var(--card); border-radius: 18px; padding: 22px; box-shadow: 0 4px 16px rgba(31,35,40, .06); border-top: 4px solid var(--blue); }
+.cj-feats b { display: block; font: 700 1.2rem var(--hd); margin-bottom: 6px; }
+.cj-feats span { color: var(--muted); }
+
+.cj-calc-wrap { align-items: center; }
+.cj-calc { display: grid; grid-template-columns: 1fr 1.4fr; gap: 16px; }
+.cj-result { background: var(--card); border-radius: 22px; padding: 30px; text-align: center; box-shadow: 0 10px 30px rgba(31,35,40, .08); display: grid; gap: 4px; justify-items: center; }
+.cj-result strong { font: 700 clamp(3.5rem, 9vw, 5rem)/1 var(--hd); color: var(--blue); }
+.cj-result span { color: var(--muted); }
+.cj-result .btn { margin-top: 14px; }
+
+.cj-side h3 { margin-bottom: 16px; }
+.cj-steps { grid-template-columns: 1fr; gap: 12px; }
+.cj-steps li { padding: 16px 18px; display: grid; grid-template-columns: 36px 1fr; column-gap: 14px; }
+.cj-steps li::before { grid-row: span 2; margin: 0; }
+.cj-tip { margin-top: 16px; color: var(--muted); font-size: .9375rem; }
+
+.cj-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.cj-mode { background: var(--card); border-radius: 20px; padding: 26px; box-shadow: 0 4px 16px rgba(31,35,40, .06); border-top: 4px solid var(--blue); display: flex; flex-direction: column; }
+.cj-mode p { color: var(--muted); }
+.cj-mode .ticks { list-style: none; padding: 0; margin: 4px 0 20px; display: grid; gap: 8px; }
+.cj-mode .ticks li { padding-left: 26px; position: relative; }
+.cj-mode .ticks li::before { content: ""; position: absolute; left: 0; top: .45em; width: 14px; height: 8px; border-left: 3px solid var(--blue); border-bottom: 3px solid var(--blue); transform: rotate(-45deg); }
+.cj-mode .btn { margin-top: auto; align-self: flex-start; }
+.seg { display: inline-flex; background: #e2e5e9; border-radius: 999px; padding: 4px; gap: 4px; justify-self: start; }
+.seg label { display: block; cursor: pointer; }
+.seg label { position: relative; }
+.seg input { position: absolute; inset: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.seg span { display: block; padding: 9px 18px; border-radius: 999px; font-weight: 600; color: var(--muted); }
+.seg input:checked + span { background: var(--card); color: var(--blue); box-shadow: 0 2px 8px rgba(31,35,40, .12); }
+.seg input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { .cj-modes { grid-template-columns: 1fr; } }
+.faq { display: grid; gap: 12px; max-width: 820px; }
+.faq details { background: var(--card); border-radius: 14px; padding: 16px 20px; box-shadow: 0 4px 16px rgba(31,35,40, .05); }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq p { margin: 10px 0 0; color: var(--muted); }
+
+@media (max-width: 860px) {
+  .cj-hero-grid { grid-template-columns: 1fr; }
+  .cj-hero-img { max-width: 230px; }
+  .cj-feats { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .cj-feats, .cj-calc { grid-template-columns: 1fr; }
+}
+.cj-hero-img { width: auto; max-width: 100%; height: 400px; }
+@media (max-width: 860px) { .cj-hero-img { height: 280px; max-width: 100%; } }

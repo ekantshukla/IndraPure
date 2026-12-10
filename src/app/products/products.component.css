@@ -1,0 +1,42 @@
+/* Page-specific styles. Shared layout and typography live in app.component.css. */
+.product-page .grid { align-items: stretch; }
+.product-page .pcard { min-width: 0; position: relative; background: var(--card); }
+.product-page .pcard .btn { margin-top: auto; }
+.product-page .pcard .tag { position: absolute; top: 14px; left: 14px; }
+.product-page .pcard.soon img { opacity: .9; }
+
+.product-img { height: 220px; width: auto; max-width: 100%; margin-top: 26px; object-fit: contain; }
+.cobrand-img { width: 100%; max-width: 260px; height: auto; }
+
+.feature { display: grid; grid-template-columns: minmax(0, 1fr) 1.3fr; gap: 40px; align-items: center; background: linear-gradient(115deg, #ffffff 0, #dee1e5 100%); border-radius: 26px; padding: 36px; box-shadow: 0 10px 30px rgba(31,35,40, .08); }
+.feature img { width: 100%; max-width: 300px; height: auto; justify-self: center; }
+.feature h2 { margin-top: 12px; }
+.ticks { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 8px; }
+.ticks li { padding-left: 28px; position: relative; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: .45em; width: 16px; height: 9px; border-left: 3px solid var(--blue); border-bottom: 3px solid var(--blue); transform: rotate(-45deg); }
+
+@media (max-width: 760px) {
+  .feature { grid-template-columns: 1fr; padding: 24px; }
+  .feature img { max-width: 220px; }
+}
+.product-page .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 900px) { .product-page .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .product-page .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.feature img { width: auto; max-width: 100%; height: 380px; }
+@media (max-width: 760px) { .feature img { height: 260px; } }
+
+/* Clear-style product cards */
+.tint{background:transparent!important}
+.grid{gap:28px!important}
+.pcard{position:relative;background:linear-gradient(180deg,#fff 0,#fff 55%,#f6f7f9 100%)!important;border:0!important;border-radius:22px!important;
+  box-shadow:0 10px 30px rgba(17,24,39,.07)!important;text-align:center;padding:30px 22px 28px!important;display:flex;flex-direction:column;align-items:center;transition:transform .2s,box-shadow .2s}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,24,39,.1)!important}
+.pcard .tag{position:absolute;top:16px;left:16px;font-size:.72rem}
+.pcard .product-img{height:190px;width:auto;object-fit:contain;margin:18px auto 22px;filter:drop-shadow(0 12px 10px rgba(17,24,39,.12))}
+.pcard h3{font-family:var(--hd);font-weight:600;font-size:1.25rem;color:#4b5563;margin:0 0 4px}
+.pcard p{color:#9aa1ab;font-size:.95rem;margin:0 0 18px;flex:1}
+.pcard .btn{background:var(--accent)!important;color:#fff!important;border:0!important;border-radius:999px!important;padding:9px 20px!important;
+  font:700 .75rem var(--bd)!important;letter-spacing:.08em;text-transform:uppercase;min-height:0;box-shadow:0 6px 14px rgba(34,102,227,.3)}
+.pcard .btn:hover{background:var(--accent-d)!important}
+.feature{background:#fff;border-radius:28px;box-shadow:0 14px 40px rgba(17,24,39,.07);padding:36px}
+html[lang=hi] .pcard .btn{letter-spacing:0;text-transform:none}

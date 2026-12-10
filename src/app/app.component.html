@@ -1,0 +1,254 @@
+<header>
+  <div class="pill">
+    <nav class="nl" aria-label="Main">
+      <button data-go="coldjars">Book Cold Jars</button>
+      <button data-go="products">Products</button>
+      <button data-go="about">About Us</button>
+    </nav>
+    <button class="brand" data-go="home" aria-label="Indra Pure home">
+      <img class="logo-word" src="assets/brand/logo.svg" alt="Indra Pure" width="88" height="78">
+    </button>
+    <nav class="nr" aria-label="More">
+      <button data-go="impact">Our Impact</button>
+      <button data-go="careers">Careers</button>
+      <button data-go="contact">Contact Us</button>
+      <div class="lang-toggle" role="group" aria-label="Language" translate="no">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिं</button>
+      </div>
+      <button class="acc" data-go="login" aria-label="Login or register">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/>
+          <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Home Page -->
+  <div class="pg" id="home">
+    <section class="hero"><div class="wrap hg">
+      <div>
+        <span class="tag now">Now booking</span>
+        <h1><span class="hb">Chilled 20 L water jars</span> <span class="hg2">for functions, shops and offices</span></h1>
+        <p class="lead">Indra Pure, from Indra Beverages Pvt. Ltd., delivers cold drinking water in insulated 20 litre jars with a tap. Book jars for a wedding, party or puja, or get a fresh supply every day for your shop or office.</p>
+        <div class="btns"><button class="btn pri" data-go="coldjars">Book cold jars</button><button class="btn" data-bot="ask">Ask IndraPure AI</button></div>
+      </div>
+      <div class="hero-portrait">
+        <img src="assets/images/indra_pure_cold_jar_20l.png" alt="Indra Pure 20 litre chilled water jar with tap" class="hero-bottle" width="609" height="882">
+      </div>
+    </div></section>
+
+    <div class="notice"><div class="wrap"><b>Now serving:</b> 20 L cold jars for functions and daily supply to shops and offices. <span>Bottles and co-branded bottles are coming soon.</span></div></div>
+
+    <div class="wrap three">
+      <div><h3>Served cold</h3><p>Jars arrive chilled, so the first glass is as cold as the last.</p></div>
+      <div><h3>Easy self-service</h3><p>An insulated jar with a tap. Guests help themselves, no pouring needed.</p></div>
+      <div><h3>For events or every day</h3><p>One-time delivery for your function, or daily jars for your shop or office. We collect the empties.</p></div>
+    </div>
+
+    <section class="tint"><div class="wrap"><h2>Book in three steps</h2><p class="sub">For a function or a daily supply.</p>
+      <ol class="steps"><li><b>Tell us what you need</b><span>The date or days, the address and the number of jars.</span></li><li><b>We confirm</b><span>We call or message you with the price and delivery slot.</span></li><li><b>Cold water, on time</b><span>Chilled jars arrive when you need them, and we collect the empties.</span></li></ol>
+      <div class="btns" style="margin-top:26px"><button class="btn pri" data-go="coldjars">Book cold jars</button></div></div></section>
+
+    <section><div class="wrap"><h2><span class="hb">Perfect</span> <span class="hg2">for</span></h2><p class="sub">Any function or workplace where people need cold water.</p><div class="ind" id="ind"></div></div></section>
+
+    <section class="tint soon-band"><div class="wrap two">
+      <div>
+        <span class="tag">Coming soon</span>
+        <h2>Indra Pure bottles</h2>
+        <p class="sub">Bottles from 500 ml to 2 L, and co-branded bottles with your logo on one side.</p>
+        <div class="chips" id="chips"></div>
+        <div class="btns" style="margin-top:22px"><button class="btn" data-go="products">See what's coming</button></div>
+      </div>
+      <img class="family" src="assets/images/indra_pure_bottles.png" alt="Indra Pure bottles in 500 ml, 750 ml, 1 L and 2 L, coming soon" loading="lazy">
+    </div></section>
+
+    <section class="cta"><div class="wrap"><h2>Function or daily supply? Keep it cool.</h2><button class="btn pri" data-go="coldjars">Book cold jars</button></div></section>
+  </div>
+
+  <!-- Cold Jars Page Component / Section -->
+  <div class="pg" id="coldjars">
+    <app-cold-jars></app-cold-jars>
+  </div>
+
+  <!-- About Page Component / Section -->
+  <div class="pg" id="about">
+    <app-about-us></app-about-us>
+  </div>
+
+  <!-- Products Page Component / Section -->
+  <div class="pg" id="products">
+    <app-products></app-products>
+  </div>
+
+  <!-- Impact Page -->
+  <div class="pg" id="impact">
+    <section class="phero"><div class="wrap"><h1>Our impact</h1><p>Good water should not cost the planet.</p></div></section>
+    <section><div class="wrap"><h2>Responsible by design</h2><p class="sub">We think about every jar and bottle from the day it is made to the day it is thrown away.</p>
+      <div class="cards"><div class="card"><h3>Reduce</h3><p>Right-sized bottles and caps that use only the plastic they need.</p></div><div class="card"><h3>Reuse</h3><p>Our 20 litre cold jars are collected after every function and used again.</p></div><div class="card"><h3>Recycle</h3><p>Recyclable PET bottles and clear collection advice.</p></div><div class="card"><h3>Recover</h3><p>Working with local recyclers to bring bottles back into use.</p></div></div></div></section>
+    <section class="tint"><div class="wrap"><h2>From bottle to new life</h2>
+      <ol class="steps"><li><b>Drink</b><span>Enjoy clean water from a bottle made to be recycled.</span></li><li><b>Return</b><span>Put the empty bottle in a recycling bin or collection point.</span></li><li><b>Renew</b><span>Recyclers turn it into new products.</span></li></ol></div></section>
+    <section><div class="wrap"><h2>Our pledges</h2><div class="soon-box"><span class="tag">Coming soon</span><p>We are setting our recycling and sustainability targets and will publish them here.</p></div></div></section>
+    <section class="cta"><div class="wrap"><h2>Want to work with us on a greener bottle?</h2><button class="btn pri" data-go="contact">Get in touch</button></div></section>
+  </div>
+
+  <!-- Media Page -->
+  <div class="pg" id="media">
+    <section class="phero"><div class="wrap"><h1>Media</h1><p>News, events and videos from Indra Pure.</p></div></section>
+    <section><div class="wrap"><div class="soon-box"><span class="tag">Coming soon</span><h3>News, photos and videos</h3><p>Photos from the functions we serve and Indra Pure news will appear here soon.</p></div></div></section>
+  </div>
+
+  <!-- Careers Page Component / Section -->
+  <div class="pg" id="careers">
+    <app-careers></app-careers>
+  </div>
+
+  <!-- Login Page -->
+  <div class="pg" id="login">
+    <section><div class="wrap"><div class="authbox"><h1>Login</h1><p class="sub">For distributors, dealers and business customers.</p><p class="soon-line"><span class="tag">Coming soon</span> Online accounts are not open yet. To book cold jars, use the <a href="#" class="lnk" data-go="coldjars">booking form</a>.</p>
+      <form id="lf" novalidate>
+        <label>Email or phone<input id="lu" autocomplete="username"></label>
+        <label>Password<input id="lp" type="password" autocomplete="current-password"></label>
+        <div><button class="btn pri" type="submit">Login</button></div>
+        <p id="ls" class="st" role="status"></p>
+        <p>New here? <a href="#" class="lnk" data-go="register">Create an account</a></p>
+      </form></div></div></section>
+  </div>
+
+  <!-- Register Page -->
+  <div class="pg" id="register">
+    <section><div class="wrap"><div class="authbox"><h1>Create an account</h1><p class="sub">Register to place and track orders.</p><p class="soon-line"><span class="tag">Coming soon</span> Registration opens soon. To book cold jars now, use the <a href="#" class="lnk" data-go="coldjars">booking form</a>.</p>
+      <form id="rf" novalidate>
+        <label>Full name<input id="rn" autocomplete="name"></label>
+        <div class="row"><label>Phone<input id="rp" type="tel" autocomplete="tel"></label><label>Email<input id="re" type="email" autocomplete="email"></label></div>
+        <div class="row"><label>City<input id="rc" autocomplete="address-level2"></label><label>I am a<select id="rt"><option>Hotel or restaurant</option><option>Retailer</option><option>Distributor</option><option>Office or institution</option><option>Other</option></select></label></div>
+        <div class="row"><label>Password<input id="rw" type="password" autocomplete="new-password"></label><label>Confirm password<input id="rv" type="password" autocomplete="new-password"></label></div>
+        <label class="chk"><input type="checkbox" id="rk"><span>I agree to the <a href="#" class="lnk" data-go="privacy">Privacy Policy</a> and <a href="#" class="lnk" data-go="disclaimer">Terms &amp; Conditions</a>.</span></label>
+        <div><button class="btn pri" type="submit">Create account</button></div>
+        <p id="rs" class="st" role="status"></p>
+        <p>Already registered? <a href="#" class="lnk" data-go="login">Login</a></p>
+      </form></div></div></section>
+  </div>
+
+  <!-- Privacy Policy Page -->
+  <div class="pg" id="privacy">
+    <section class="phero"><div class="wrap"><h1>Privacy Policy</h1><p>How Indra Beverages Pvt. Ltd. handles the details you share with us.</p></div></section>
+    <section><div class="wrap legal">
+      <p class="note">[Have this text checked by your legal adviser before going live.]</p>
+      <h3>What we collect</h3><p>When you use our contact or registration forms we ask for your name, phone number and, if you choose, your email address, city and message.</p>
+      <h3>How we use it</h3><p>We use these details only to answer your enquiry, prepare quotes and deliver orders. We do not sell your details to anyone.</p>
+      <h3>How long we keep it</h3><p>We keep enquiry details for as long as we need them to serve you, and delete them when you ask us to.</p>
+      <h3>Contact</h3><p>For any privacy question, write to indrapurewater&#64;gmail.com.</p>
+    </div></section>
+  </div>
+
+  <!-- Disclaimer Page -->
+  <div class="pg" id="disclaimer">
+    <section class="phero"><div class="wrap"><h1>Disclaimer</h1><p>Please read before relying on information on this website.</p></div></section>
+    <section><div class="wrap legal">
+      <p class="note">[Have this text checked by your legal adviser before going live.]</p>
+      <p>The information on this website is for general information about Indra Pure products. Product images are for illustration and the final bottle and label may differ.</p>
+      <p>Prices, sizes and availability can change without notice. Please contact us for a confirmed quote.</p>
+      <p>Links to other websites are provided for convenience; Indra Beverages Pvt. Ltd. is not responsible for their content.</p>
+    </div></section>
+  </div>
+
+  <!-- Contact Us Component / Section -->
+  <div class="pg" id="contact">
+    <app-contact-us></app-contact-us>
+  </div>
+</main>
+
+<section class="band" id="band">
+  <div class="wrap">
+    <div class="bandbox">
+      <img class="band-jar" src="assets/images/indra_pure_cold_jar_20l.png" alt="" width="56" height="83">
+      <div>
+        <h3>Need cold water?</h3>
+        <p>Chilled 20 L Indra Pure jars for your function, or every day for your shop or office.</p>
+      </div>
+      <button class="btn" data-go="coldjars">Book Cold Jars</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <!-- Brand / About Column -->
+    <div>
+      <div class="brand l"><img class="logo-word" src="assets/brand/logo-white.svg" alt="Indra Pure" width="88" height="78"></div>
+      <p>Chilled 20 L water jars for functions, shops and offices. Bottles coming soon.</p>
+      <div class="parent-brand">
+        <span>A brand of</span>
+        <img src="assets/brand/indra-beverages-on-blue.svg" alt="Indra Beverages Private Limited" width="220" height="66" loading="lazy">
+      </div>
+    </div>
+
+    <!-- Quick Links Column -->
+    <div>
+      <h4>Quick Links</h4>
+      <button data-go="home">Home</button>
+      <button data-go="coldjars">Book Cold Jars</button>
+      <button data-go="about">About Us</button>
+      <button data-go="products">Products</button>
+      <button data-go="impact">Our Impact</button>
+      <button data-go="contact">Contact Us</button>
+      <button data-go="media">Media</button>
+      <button data-go="careers">Careers</button>
+    </div>
+
+    <!-- Contact Us Column -->
+    <div>
+      <h4>Contact Us</h4>
+      <p><strong>INDRA BEVERAGES PVT. LTD.</strong></p>
+      <p><strong>Plant Address:</strong><br>Vill. &amp; Post Aichana, Tehsil Charkhari,<br>District Mahoba, Uttar Pradesh – 210425</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Aichana%2C%20Charkhari%2C%20Mahoba%2C%20Uttar%20Pradesh%20210425" target="_blank" rel="noopener" class="map-link">View on Google Maps &rarr;</a></p>
+    </div>
+
+    <!-- Customer Support Column (Side-by-side) -->
+    <div>
+      <h4>Customer Support</h4>
+      <p>
+        <a href="mailto:indrapurewater@gmail.com">indrapurewater&#64;gmail.com</a><br>
+        <a href="tel:+919380709503">+91 93807 09503</a><br>
+        Monday – Saturday<br>
+        9:30 AM – 6:30 PM
+      </p>
+
+      <!-- Social Media Icons -->
+      <div class="social-icons">
+        <!-- Replace "#" with your page links. Facebook is already connected. -->
+        <a href="https://www.facebook.com/profile.php?id=61594630727289" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"/></svg></a>
+        <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright & Legal Bottom Bar -->
+  <div class="wrap copy">
+    <div class="copyright-text">
+      <span>&copy; 2026 Indra Beverages Pvt. Ltd.</span>
+      <span class="separator">|</span>
+      <span>All rights reserved.</span>
+    </div>
+    <div class="legal-links">
+      <button data-go="privacy">Privacy Policy</button>
+      <span class="separator">|</span>
+      <button data-go="disclaimer">Disclaimer</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile app-style bottom navigation (shown on phones only) -->
+<nav class="tabbar" aria-label="Mobile">
+  <button data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h5v-6h4v6h5V9.5"/></svg><span>Home</span></button>
+  <button data-go="coldjars"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="14" rx="2"/><path d="M9 7V4h6v3M5 11h14M11 16h2v2h-2z"/></svg><span>Book Jars</span></button>
+  <button data-go="products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4v3l1.5 2.5V20a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2V7.5L10 5zM8.5 10h7M8.5 17h7"/></svg><span>Products</span></button>
+  <button data-go="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>About</span></button>
+  <button data-go="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg><span>Contact</span></button>
+</nav>

@@ -1,0 +1,142 @@
+<div class="cj-page">
+  <section class="phero cj-hero">
+    <div class="wrap cj-hero-grid">
+      <div>
+        <span class="tag now">Available now</span>
+        <h1><span class="hb">20 L cold water jars</span> <span class="hg2">for functions, shops and offices</span></h1>
+        <p>Chilled Indra Pure drinking water in insulated 20 litre jars with a tap. Book jars for a function, or get a fresh supply delivered every day to your shop or office.</p>
+        <div class="btns"><button class="btn pri" type="button" data-scroll="cj-book">Book cold jars</button></div>
+      </div>
+      <img class="cj-hero-img" src="assets/images/indra_pure_cold_jar_20l.png" alt="Indra Pure 20 litre chilled water jar with tap" width="609" height="882">
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Two ways to order</h2>
+      <p class="sub">Choose what fits you. Both come chilled, in insulated jars with a tap.</p>
+      <div class="cj-modes">
+        <div class="cj-mode">
+          <h3>For a function</h3>
+          <p>Weddings, birthday parties, pujas, kathas, reunions, office events and shop openings.</p>
+          <ul class="ticks"><li>Delivered before your guests arrive</li><li>Guests serve themselves from the tap</li><li>Empty jars picked up after</li></ul>
+          <button class="btn pri sm" type="button" data-mode="function" data-scroll="cj-book">Book for a function</button>
+        </div>
+        <div class="cj-mode">
+          <h3>Daily for shops and offices</h3>
+          <p>Shops, showrooms, offices, clinics, schools, coaching centres and workshops.</p>
+          <ul class="ticks"><li>Fresh chilled jars every morning</li><li>Empty jars swapped on each delivery</li><li>Choose your days and number of jars</li></ul>
+          <button class="btn pri sm" type="button" data-mode="daily" data-scroll="cj-book">Start daily supply</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap two cj-calc-wrap">
+      <div>
+        <h2>How many jars do I need?</h2>
+        <p class="sub">For a function: one 20 L jar fills about 80 glasses of 250 ml. Enter your guests to get an estimate.</p>
+        <div class="cj-calc">
+          <label>Number of guests<input id="cg" type="number" min="1" max="20000" value="150" inputmode="numeric"></label>
+          <label>Season
+            <select id="cs">
+              <option value="2">Winter (about 2 glasses each)</option>
+              <option value="3" selected>Summer (about 3 glasses each)</option>
+              <option value="4">Hot day outdoors (about 4 glasses each)</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="cj-result" aria-live="polite">
+        <span>You need about</span>
+        <strong id="cr">6</strong>
+        <span id="crl">jars of 20 L</span>
+        <button class="btn pri sm" type="button" id="cuse">Use this in my booking</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cj-book">
+    <div class="wrap two">
+      <form id="bf" novalidate>
+        <h2>Book cold jars</h2>
+        <p class="sub">Send your booking on WhatsApp. We confirm the price and delivery time with you. Prefer to chat? <button class="bot-link" type="button" data-bot="book">Book with IndraPure AI</button></p>
+        <div class="seg" role="radiogroup" aria-label="Order type">
+          <label><input type="radio" name="bm" value="function" checked><span>For a function</span></label>
+          <label><input type="radio" name="bm" value="daily"><span>Daily supply</span></label>
+        </div>
+        <div class="row">
+          <label>Full name<input id="bn" autocomplete="name"></label>
+          <label>Phone<input id="bp" type="tel" autocomplete="tel"></label>
+        </div>
+        <div class="row">
+          <label data-for="function">Function
+            <select id="bt">
+              <option>Wedding</option>
+              <option>Birthday party</option>
+              <option>Puja or katha</option>
+              <option>Corporate or office event</option>
+              <option>Shop or showroom opening</option>
+              <option>Get-together</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label data-for="daily" hidden>Type of place
+            <select id="bb">
+              <option>Shop or showroom</option>
+              <option>Office</option>
+              <option>Clinic or hospital</option>
+              <option>School or coaching centre</option>
+              <option>Factory or workshop</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label><span id="bql">Number of jars</span><input id="bq" type="number" min="1" max="500" value="6" inputmode="numeric"></label>
+        </div>
+        <div class="row">
+          <label><span id="bdl">Date</span><input id="bd" type="date"></label>
+          <label>Delivery time<input id="bh" type="time" value="10:00"></label>
+        </div>
+        <label data-for="daily" hidden>Delivery days
+          <select id="bw">
+            <option>Monday to Saturday</option>
+            <option>Every day</option>
+            <option>Monday to Friday</option>
+            <option>Only on days I message</option>
+          </select>
+        </label>
+        <label>Delivery address<textarea id="ba" autocomplete="street-address" placeholder="Venue or shop name, street, area, city"></textarea></label>
+        <label>Anything else (optional)<input id="bx" placeholder="Landmark, contact person, anything we should know"></label>
+        <label class="chk"><input type="checkbox" id="bk"><span>I agree to the <a href="#" class="lnk" data-go="privacy">Privacy Policy</a> and <a href="#" class="lnk" data-go="disclaimer">Terms &amp; Conditions</a>.</span></label>
+        <div><button class="btn pri" type="submit">Send booking on WhatsApp</button></div>
+        <p id="bs" class="st" role="status"></p>
+      </form>
+
+      <aside class="cj-side">
+        <h3>How booking works</h3>
+        <ol class="steps cj-steps">
+          <li><b>Send your booking</b><span>Fill in the form. It opens WhatsApp with your details.</span></li>
+          <li><b>We confirm</b><span>We call or message you with the price and delivery slot.</span></li>
+          <li><b>Delivered chilled</b><span>Jars arrive cold, before your function or when your shop opens.</span></li>
+          <li><b>We pick up</b><span>Empty jars are collected after the function, or swapped on each daily delivery.</span></li>
+        </ol>
+        <p class="cj-tip">Booking for today or tomorrow? Message us and we will try to fit you in.</p>
+        <p class="cj-tip">Have a question? <button class="bot-link" type="button" data-bot="ask">Ask IndraPure AI</button></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <div class="faq">
+        <details><summary>Is the jar returnable?</summary><p>Yes. For functions we pick the jars up after. For daily supply we swap your empty jars for full, chilled ones on each delivery.</p></details>
+        <details><summary>Can I get cold jars every day for my shop or office?</summary><p>Yes. Choose "Daily supply" in the form, tell us how many jars you need each day and which days, and we will set up a regular delivery.</p></details>
+        <details><summary>How early should I book?</summary><p>Book as early as you can, especially in the wedding season. Two or three days ahead is best.</p></details>
+        <details><summary>What does it cost?</summary><p>Price depends on the number of jars, how often you need them and the delivery distance. We share the exact price when we confirm your booking. Daily supply customers get a monthly rate.</p></details>
+        <details><summary>Do you sell bottles too?</summary><p>Indra Pure bottles from 500 ml to 2 L, and co-branded bottles, are coming soon.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
