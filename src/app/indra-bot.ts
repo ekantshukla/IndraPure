@@ -123,7 +123,16 @@ export class IndraBot {
   }
 
   // ---------- chat output ----------
-  private bot(text: string, chips: Chip[] = []): void {
+  private renders = new Map<HTMLElement, () => string>();
+
+  /** Re-draw every message and chip in the current language (called when the visitor switches EN/हिं). */
+  relabel(): void {
+    this.renders.forEach((render, el) => { if (el.isConnected) el.textContent = render(); });
+    this.chipsEl.querySelectorAll<HTMLButtonElement>('button[data-en]').forEach((b) => { b.textContent = this.t(b.dataset['en'] ?? ''); });
+  }
+
+  private bot(text: string | (() => string), chips: Chip[] = []): void {
+    const render = typeof text === 'string' ? () => this.t(text) : text;
     this.queue = this.queue.then(() => new Promise<void>((resolve) => {
       const typing = this.add('bot', '');
       typing.classList.add('typing');
@@ -131,11 +140,12 @@ export class IndraBot {
       this.setChips([]);
       setTimeout(() => {
         typing.classList.remove('typing');
-        typing.textContent = this.t(text);
+        typing.textContent = render();
+        this.renders.set(typing, render);
         this.setChips(chips);
         this.scroll();
         resolve();
-      }, Math.min(900, 280 + text.length * 4));
+      }, Math.min(900, 280 + render().length * 4));
     }));
   }
 
@@ -153,6 +163,7 @@ export class IndraBot {
       const button = document.createElement('button');
       button.type = 'button';
       button.textContent = this.t(chip.label);
+      button.dataset['en'] = chip.label;
       button.dataset['value'] = chip.value ?? chip.label;   // the English value drives the logic
       return button;
     }));
@@ -384,9 +395,9 @@ export class IndraBot {
   }
 
   private confirm(): void {
-    const d = this.draft;
+    const d = { ...this.draft };
     const daily = d.mode === 'daily';
-    const lines = [
+    const lines = () => [
       this.t(daily ? 'Daily supply of 20 L cold jars' : '20 L cold jars for a function'),
       `${this.t('Name')}: ${d.name}`, `${this.t('Phone')}: ${d.phone}`,
       `${this.t(daily ? 'Place' : 'Function')}: ${this.t(d.kind)}`,
@@ -395,21 +406,21 @@ export class IndraBot {
       `${this.t(daily ? 'Start date' : 'Date')}: ${this.pretty(d.date)}`,
       `${this.t('Time')}: ${this.t(d.time)}`, `${this.t('Address')}: ${d.address}`
     ].filter(Boolean);
-    this.bot(`${this.t('Please check your booking:')}\n\n${lines.join('\n')}`,
+    this.bot(() => `${this.t('Please check your booking:')}\n\n${lines().join('\n')}`,
       [{ label: 'Send on WhatsApp', value: 'send' }, { label: 'Edit in the form', value: 'form' }, { label: 'Start over', value: 'cancel' }]);
   }
 
   private message(): string {
-    const d = this.draft;
+    const d = this.draft; const t = (s: string) => this.t(s);
     return (d.mode === 'daily' ? [
-      'Hello Indra Pure, I would like a daily supply of 20 L cold jars.',
-      `Name: ${d.name}`, `Phone: ${d.phone}`, `Place: ${d.kind}`, `Jars per day: ${d.jars}`,
-      `Delivery days: ${d.days}`, `Start date: ${this.pretty(d.date)}`, `Delivery time: ${d.time}`, `Address: ${d.address}`
+      t('Hello Indra Pure, I would like a daily supply of 20 L cold jars.'),
+      `${t('Name')}: ${d.name}`, `${t('Phone')}: ${d.phone}`, `${t('Place')}: ${t(d.kind)}`, `${t('Jars per day')}: ${d.jars}`,
+      `${t('Delivery days')}: ${t(d.days)}`, `${t('Start date')}: ${this.pretty(d.date)}`, `${t('Delivery time')}: ${t(d.time)}`, `${t('Address')}: ${d.address}`
     ] : [
-      'Hello Indra Pure, I would like to book 20 L cold jars for a function.',
-      `Name: ${d.name}`, `Phone: ${d.phone}`, `Function: ${d.kind}`, `Jars: ${d.jars}`,
-      `Date: ${this.pretty(d.date)}`, `Delivery time: ${d.time}`, `Address: ${d.address}`
-    ]).join('\n') + '\n(Sent with IndraPure AI)';
+      t('Hello Indra Pure, I would like to book 20 L cold jars for a function.'),
+      `${t('Name')}: ${d.name}`, `${t('Phone')}: ${d.phone}`, `${t('Function')}: ${t(d.kind)}`, `${t('Jars')}: ${d.jars}`,
+      `${t('Date')}: ${this.pretty(d.date)}`, `${t('Delivery time')}: ${t(d.time)}`, `${t('Address')}: ${d.address}`
+    ]).join('\n') + '\n' + t('(Sent with IndraPure AI)');
   }
 
   // ---------- helpers ----------

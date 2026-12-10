@@ -73,6 +73,7 @@ export class AppComponent implements AfterViewInit {
     });
     this.assistant.mount();
     this.i18n.onChange(() => {
+      this.assistant?.relabel();
       this.setBookingMode(this.bookingMode());
       this.refreshEstimate();
       document.title = `${this.t(this.titles[this.currentPage] ?? 'Indra Pure')} | Indra Pure`;
@@ -378,15 +379,16 @@ export class AppComponent implements AfterViewInit {
       return;
     }
 
+    const t = (x: string) => this.t(x);
     const message = [
-      'Hello Indra Pure, I would like to talk to you.',
-      `Name: ${value('n')}`,
-      `Phone: ${value('p')}`,
-      value('e') ? `Email: ${value('e')}` : '',
-      value('c') ? `City: ${value('c')}` : '',
-      `Enquiry: ${value('k')}`,
-      value('s') ? `Product: ${value('s')}` : '',
-      value('d') ? `Message: ${value('d')}` : ''
+      t('Hello Indra Pure, I would like to talk to you.'),
+      `${t('Name')}: ${value('n')}`,
+      `${t('Phone')}: ${value('p')}`,
+      value('e') ? `${t('Email')}: ${value('e')}` : '',
+      value('c') ? `${t('City')}: ${value('c')}` : '',
+      `${t('Enquiry')}: ${t(value('k'))}`,
+      value('s') ? `${t('Product')}: ${t(value('s'))}` : '',
+      value('d') ? `${t('Message')}: ${value('d')}` : ''
     ].filter(Boolean).join('\n');
 
     this.sendWhatsApp(message, say);
@@ -410,27 +412,28 @@ export class AppComponent implements AfterViewInit {
     if (!this.byId<HTMLInputElement>('bk')?.checked) { say(this.t('Please agree to the Privacy Policy and Terms to continue.')); return; }
 
     const [year, month, day] = value('bd').split('-');
+    const t = (x: string) => this.t(x);
     const message = (daily ? [
-      'Hello Indra Pure, I would like a daily supply of 20 L cold jars.',
-      `Name: ${value('bn')}`,
-      `Phone: ${value('bp')}`,
-      `Place: ${value('bb')}`,
-      `Jars per day: ${jars}`,
-      `Delivery days: ${value('bw')}`,
-      `Start date: ${day}/${month}/${year}`,
-      value('bh') ? `Delivery time: ${value('bh')}` : '',
-      `Address: ${value('ba')}`,
-      value('bx') ? `Note: ${value('bx')}` : ''
+      t('Hello Indra Pure, I would like a daily supply of 20 L cold jars.'),
+      `${t('Name')}: ${value('bn')}`,
+      `${t('Phone')}: ${value('bp')}`,
+      `${t('Place')}: ${t(value('bb'))}`,
+      `${t('Jars per day')}: ${jars}`,
+      `${t('Delivery days')}: ${t(value('bw'))}`,
+      `${t('Start date')}: ${day}/${month}/${year}`,
+      value('bh') ? `${t('Delivery time')}: ${t(value('bh'))}` : '',
+      `${t('Address')}: ${value('ba')}`,
+      value('bx') ? `${t('Note')}: ${value('bx')}` : ''
     ] : [
-      'Hello Indra Pure, I would like to book 20 L cold jars for a function.',
-      `Name: ${value('bn')}`,
-      `Phone: ${value('bp')}`,
-      `Function: ${value('bt')}`,
-      `Jars: ${jars}`,
-      `Date: ${day}/${month}/${year}`,
-      value('bh') ? `Delivery time: ${value('bh')}` : '',
-      `Address: ${value('ba')}`,
-      value('bx') ? `Note: ${value('bx')}` : ''
+      t('Hello Indra Pure, I would like to book 20 L cold jars for a function.'),
+      `${t('Name')}: ${value('bn')}`,
+      `${t('Phone')}: ${value('bp')}`,
+      `${t('Function')}: ${t(value('bt'))}`,
+      `${t('Jars')}: ${jars}`,
+      `${t('Date')}: ${day}/${month}/${year}`,
+      value('bh') ? `${t('Delivery time')}: ${t(value('bh'))}` : '',
+      `${t('Address')}: ${value('ba')}`,
+      value('bx') ? `${t('Note')}: ${value('bx')}` : ''
     ]).filter(Boolean).join('\n');
 
     this.sendWhatsApp(message, say);
