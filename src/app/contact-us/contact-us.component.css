@@ -30,7 +30,7 @@
 .contact-page form#f input, 
 .contact-page form#f select, 
 .contact-page form#f textarea {
-  border: 1px solid #8BACE4;
+  border: 1px solid #CEBEA1;
   border-radius: 8px;
   padding: 12px 14px;
   background-color: #fff;
@@ -49,9 +49,9 @@
 .contact-page form#f input:focus, 
 .contact-page form#f select:focus, 
 .contact-page form#f textarea:focus {
-  border-color: #244E97;
+  border-color: #1F1D1A;
   outline: none;
-  box-shadow: 0 0 0 3px rgba(34,102,227, 0.15);
+  box-shadow: 0 0 0 3px rgba(31,29,26, 0.15);
 }
 
 .contact-page form#f label {

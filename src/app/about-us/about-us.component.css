@@ -2,6 +2,6 @@
 .about-page .two { align-items: start; }
 .about-page .panel { align-self: start; }
 
-.about-page .company-card { margin-top: 22px; background: var(--card); border-radius: 18px; padding: 24px; box-shadow: 0 6px 20px rgba(31,35,40,.07); }
+.about-page .company-card { margin-top: 22px; background: var(--card); border-radius: 18px; padding: 24px; box-shadow: 0 6px 20px rgba(31,29,26,.07); }
 .about-page .company-card img { display: block; width: 100%; max-width: 300px; height: auto; margin-bottom: 14px; }
 .about-page .company-card p { margin: 0; color: var(--muted); }
